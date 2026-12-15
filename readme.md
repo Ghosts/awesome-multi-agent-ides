@@ -33,6 +33,7 @@ A multi-agent IDE runs more than one coding agent in parallel and keeps their fi
 - [dmux](https://dmux.ai) - Dev agent multiplexer that pairs coding agents with Git worktrees over tmux.
 - [Gas Town](https://github.com/gastownhall/gastown) - Workspace manager that coordinates many coding agents and keeps their work in Git.
 - [herdr](https://herdr.dev) - Runtime and terminal multiplexer that coding agents live on, with persistent workspaces.
+- [Muxflow](https://gal064.github.io/muxflow/) - Remote-first tmux IDE for parallel coding agents on local and SSH hosts, with desktop and mobile notifications.
 
 ## Web and team workspaces
 
