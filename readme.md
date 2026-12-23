@@ -38,7 +38,7 @@ A multi-agent IDE runs more than one coding agent in parallel and keeps their fi
 ## Web and team workspaces
 
 - [Multica](https://multica.ai) - Team board where people and coding agents share issues, pull requests, and review.
-- [Polaris](https://plrs.sh) - Your team's home for coding agents in the cloud. Agents already write the code well, so Polaris is built for everything around it, from first prototype to production.
+- [Polaris](https://plrs.sh) - Your team's home for coding agents in the cloud. Agents already write the code. Polaris gives your team and agents one place to do everything else, from prototype to production.
 - [Vibe Kanban](https://www.vibekanban.com) - Kanban board for queuing tasks across Claude Code, Codex, and other coding agents.
 
 ## Editors with parallel agents
