@@ -23,6 +23,7 @@ A multi-agent IDE runs more than one coding agent in parallel and keeps their fi
 - [Paradev](https://paradev.com) - Open source desktop app for orchestrating coding agents in parallel on your own subscriptions.
 - [Paseo](https://paseo.sh) - Local daemon, with desktop, mobile, and web clients, for supervising multiple coding agents.
 - [T3 Code](https://t3.codes) - Desktop and phone control plane for Claude Code, Codex, and other coding agents.
+- [Tesseract](https://tesseract.dev) - Desktop app for Windows, macOS, and Linux that runs Claude Code, Codex, Gemini CLI, OpenCode, and other coding agents, a different one per conversation, each able to work in its own Git worktree.
 - [Xum](https://github.com/coder/xum) - Desktop multiplexer for parallel coding agents, with Git worktrees and SSH. Renamed from Mux.
 
 ## Terminal orchestrators
